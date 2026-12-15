@@ -1,20 +1,45 @@
+<?php include __DIR__ . '/seo.php'; ?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 
 <head>
     <meta charset="utf-8">
-    <title>Macvel Software Solutions</title>
+    <title><?= seo_e($seo['title']) ?></title>
+    <meta name="description" content="<?= seo_e($seo['description']) ?>">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="<?= seo_e($seoCanonical) ?>">
+
+    <!-- Open Graph / social sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="<?= seo_e($SITE_NAME) ?>">
+    <meta property="og:title" content="<?= seo_e($seo['title']) ?>">
+    <meta property="og:description" content="<?= seo_e($seo['description']) ?>">
+    <meta property="og:url" content="<?= seo_e($seoCanonical) ?>">
+    <meta property="og:image" content="<?= seo_e($seoImage) ?>">
+    <meta property="og:locale" content="en_IN">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="<?= seo_e($seo['title']) ?>">
+    <meta name="twitter:description" content="<?= seo_e($seo['description']) ?>">
+    <meta name="twitter:image" content="<?= seo_e($seoImage) ?>">
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+<?= $seoJsonLd ?>
+
+    </script>
+
     <!-- Stylesheets -->
     <link href="assets/css/bootstrap.min.css" rel="stylesheet">
     <link href="assets/css/style.css" rel="stylesheet">
     <link href="assets/css/responsive.css" rel="stylesheet">
+    <link href="assets/css/products.css?v=<?= filemtime(__DIR__ . '/assets/css/products.css') ?>" rel="stylesheet">
 
-    <link rel="shortcut icon" href="assets/images/logo.png" type="image/x-icon">
-    <link rel="icon" href="assets/images/logo.png" type="image/x-icon">
+    <link rel="apple-touch-icon" href="assets/images/logo.png">
+    <link rel="icon" href="assets/images/logo.png" type="image/png">
 
     <!-- Responsive -->
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 
 <body>
@@ -51,7 +76,7 @@
                 <!-- Main box -->
                 <div class="main-box container">
                     <div class="logo-box">
-                        <div class="logo"><a href="index.php"><img src="assets/images/logo.png" alt="" title="Oitech"></a>
+                        <div class="logo"><a href="index.php"><img src="assets/images/logo.png" alt="Macvel Software Solutions logo"></a>
                         </div>
                     </div>
 
@@ -64,6 +89,7 @@
                                 <li class="<?php if (basename($path) == 'aboutus.php') { ?>current<?php } ?>"><a href="aboutus.php">About Us</a></li>
                                 <li class="<?php if (basename($path) == 'training.php') { ?>current<?php } ?>"><a href="training.php">Training Programs</a></li>
                                 <li class="<?php if (basename($path) == 'services.php' || basename($path) == 'software-development.php' || basename($path) == 'enterprise-applications.php' || basename($path) == 'desktop-applications.php' || basename($path) == 'seo-digital-marketing.php' || basename($path) == 'website-maintanance.php' || basename($path) == 'cloud-applications.php') { ?>current<?php } ?>"><a href="services.php">Services</a></li> 
+                                <li class="<?php if (basename($path) == 'products.php' || isset($PRODUCTS[basename($path)])) { ?>current<?php } ?>"><a href="products.php">Products</a></li>
                                 <li class="<?php if (basename($path) == 'contact-us.php') { ?>current<?php } ?>"><a href="contact-us.php">Contact Us</a></li> 
                                 <a href="register.php" class="theme-btn btn-style-one"><span class="btn-title">Register Now</span></a>
                             </ul>
@@ -91,7 +117,7 @@
                 <!--Here Menu Will Come Automatically Via Javascript / Same Menu as in Header-->
                 <nav class="menu-box">
                     <div class="upper-box">
-                        <div class="nav-logo"><a href="index.php"><img src="assets/images/logo.png" alt="" title=""></a></div>
+                        <div class="nav-logo"><a href="index.php"><img src="assets/images/logo.png" alt="Macvel Software Solutions logo"></a></div>
                         <div class="close-btn"><i class="icon fa fa-times"></i></div>
                     </div>
 
@@ -107,7 +133,7 @@
                     <div class="inner-container">
                         <!--Logo-->
                         <div class="logo">
-                            <a href="index.php" title=""><img src="assets/images/logo.png" alt="" title=""></a>
+                            <a href="index.php" title=""><img src="assets/images/logo.png" alt="Macvel Software Solutions logo"></a>
                         </div>
 
                         <!--Right Col-->

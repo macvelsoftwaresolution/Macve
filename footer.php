@@ -1,63 +1,71 @@
 <!-- Main Footer -->
+<?php
+$footerServices = [
+    "software-development.php"    => "Software Development",
+    "enterprise-applications.php" => "Enterprise Applications",
+    "desktop-applications.php"    => "Desktop Applications",
+    "cloud-applications.php"      => "Cloud Applications",
+    "seo-digital-marketing.php"   => "SEO & Digital Marketing",
+    "website-maintanance.php"     => "Website Maintenance",
+];
+?>
         <footer class="main-footer">
             <div class="bg-image" style="background-image: url(assets/images/background/2.jpg)"></div>
 
             <!--Widgets Section-->
             <div class="widgets-section">
                 <div class="auto-container">
-                    <div class="row justify-content-lg-between" >
-                        <!--Footer Column-->
-                        <div class="footer-column col-xl-3 col-lg-4 col-md-6 col-sm-12">
+                    <div class="row justify-content-lg-between">
+                        <!--About-->
+                        <div class="footer-column col-xl-3 col-lg-6 col-md-6 col-sm-12">
                             <div class="footer-widget about-widget">
-                                <div class="logo"><a href="index.php"><img src="assets/images/logo.png" alt=""></a></div>
-                                <div class="text">Macvel – Crafting Cutting-Edge Software and Innovative Solutions to Drive Your Success.</div>
-                                
+                                <div class="logo"><a href="index.php"><img src="assets/images/logo.png" alt="Macvel Software Solutions logo"></a></div>
+                                <div class="text">Software company and IT training centre in Sivakasi. We build custom software, web and mobile apps, and train students from basics to advanced.</div>
+                                <a href="register.php" class="theme-btn btn-style-one footer-btn"><span class="btn-title">Register Now</span></a>
                             </div>
                         </div>
 
-                        <!--Footer Column-->
-                        <div class="footer-column col-xl-3 col-lg-4 col-md-6 col-sm-12">
+                        <!--Quick Links-->
+                        <div class="footer-column col-xl-2 col-lg-6 col-md-6 col-sm-12">
                             <div class="footer-widget">
                                 <h3 class="widget-title">Quick Links</h3>
                                 <ul class="user-links">
-                                    <li><a href="index.php">Home</a></li> 
-                                    <li><a href="aboutus.php">About Us</a></li> 
-                                    <li><a href="training.php">Traning Programs</a></li>
+                                    <li><a href="index.php">Home</a></li>
+                                    <li><a href="aboutus.php">About Us</a></li>
+                                    <li><a href="training.php">Training Programs</a></li>
                                     <li><a href="services.php">Services</a></li>
+                                    <li><a href="products.php">Products</a></li>
                                     <li><a href="contact-us.php">Contact Us</a></li>
                                 </ul>
                             </div>
                         </div>
-                        <!-- <div class="footer-column col-xl-3 col-lg-4 col-md-6 col-sm-12">
+
+                        <!--Services-->
+                        <div class="footer-column col-xl-3 col-lg-6 col-md-6 col-sm-12">
                             <div class="footer-widget">
                                 <h3 class="widget-title">Services</h3>
                                 <ul class="user-links">
-                                    <li><a href="#">Software Development</a></li>
-                                    <li><a href="#">Enterprise Applications</a></li>
-                                    <li><a href="#">Desktop Applications</a></li>
-                                    <li><a href="#">SEO & Digital Marketing</a></li>
-                                    <li><a href="#">Website Maintenance</a></li>
+                                    <?php foreach ($footerServices as $fsFile => $fsName): ?>
+                                    <li><a href="<?= $fsFile ?>"><?= htmlspecialchars($fsName) ?></a></li>
+                                    <?php endforeach; ?>
                                 </ul>
                             </div>
-                        </div> -->
-                        <!--Footer Column-->
-                        <div class="footer-column col-xl-3 col-lg-4 col-md-6 col-sm-12">
+                        </div>
+
+                        <!--Contact-->
+                        <div class="footer-column col-xl-3 col-lg-6 col-md-6 col-sm-12">
                             <div class="footer-widget contact-widget">
                                 <h3 class="widget-title">Contact Us</h3>
                                 <div class="widget-content">
-                                    <div class="text">State Bank Colony, Ragland Nursery And Primary School, Satchiyapuram,Sivakasi, Tamil Nadu 626124</div>
+                                    <address class="text">State Bank Colony, near Ragland Nursery &amp; Primary School, Satchiyapuram, Sivakasi, Tamil Nadu 626124</address>
                                     <ul class="contact-info">
-                                        <li><i class="fa fa-envelope"></i> <a
-                                                href="mailto:admin@macvelsoftware.com"><span
-                                                    class="__cf_email__" >admin@macvelsoftware.com</span></a><br>
-                                        </li>
-                                        <li><i class="fa fa-phone-square"></i> <a href="tel:9443583356">9443583356 </a></li>
-                                        <li><i class="fa fa-phone-square"></i> <a href="tel:9080685175">90806 85175</a></li>
+                                        <li><i class="fa fa-envelope"></i> <a href="mailto:admin@macvelsoftware.com">admin@macvelsoftware.com</a></li>
+                                        <li><i class="fa fa-phone-square"></i> <a href="tel:+919443583356">+91 94435 83356</a></li>
+                                        <li><i class="fa fa-phone-square"></i> <a href="tel:+919080685175">+91 90806 85175</a></li>
                                     </ul>
                                 </div>
                             </div>
                         </div>
- 
                     </div>
                 </div>
             </div>
@@ -65,10 +73,7 @@
             <div class="footer-bottom">
                 <div class="auto-container">
                     <div class="inner-container">
-                        <div class="copyright-text">© <a href="index.php" class="text-white">Macvel Software Solutions</a> | All rights reserved. 
-                        </div>
-
-
+                        <div class="copyright-text">&copy; <?= date("Y") ?> <a href="index.php" class="text-white">Macvel Software Solutions Private Limited</a>, Sivakasi. All rights reserved.</div>
                     </div>
                 </div>
             </div>

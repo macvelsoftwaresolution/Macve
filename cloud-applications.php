@@ -21,8 +21,8 @@
             <div class="info-column col-xl-6 col-lg-6 col-md-12 col-sm-12 order-2 ">
                 <div class="inner-column wow fadeInRight">
                     <div class="sec-title mb-4">
-                        <div class="sub-title">Enterprise Solutions Business Impact</div>
-                        <h3>Drive efficiency and scalability</h3>
+                        <div class="sub-title">Cloud Solutions</div>
+                        <h2>Secure, Scalable Apps in the Cloud</h2>
                         <p>Leverage the power of cloud applications to streamline operations, reduce overhead, and enable real-time collaboration. 
                         </p>
                     </div>
@@ -53,39 +53,10 @@
             <div class="form-column   col-lg-6 col-md-12 col-sm-12 align-self-center">
                 <div class="inner-column">
                     <!-- Contact Form -->
-                    <!-- <div class="contact-form light wow fadeInLeft">
-                        <div class="title-box">
-                        	<span class="sub-title">Contact us</span>
-                        	<h3>Schedule Call</h3>
-                        </div> 
-                        <form method="post" action="" id="contact-form">
-                        	<div class="form-group">
-                        		<input type="text" name="full_name" placeholder="Your Name" required>
-                        	</div>
-                        
-                        	<div class="form-group">
-                        		<input type="text" name="Email" placeholder="Email Address" required>
-                        	</div>
-                        
-                        	<div class="form-group">
-                        		<input type="text" name="Phone" placeholder="Phone Number" required>
-                        	</div>
-                                                 <div class="form-group">
-                        		<input type="text" name="Country" placeholder="Country" required>
-                        	</div>
-                        	<div class="form-group">
-                        		<textarea name="message" placeholder="Write a Message" required></textarea>
-                        	</div>
-                        
-                        	<div class="form-group">
-                        		<button class="theme-btn btn-style-one" type="submit" name="submit-form"><span class="btn-title">Send a m essage</span></button>
-                        	</div>
-                        </form>
-                        </div> -->
                     <!--End Contact Form -->
                     <div class="image-column">
                     <div class="image-box">
-                        <figure class="image"><img src="assets/images/resource/benefits.jpg" alt=""></figure>
+                        <figure class="image"><img src="assets/images/resource/benefits.jpg" alt="Benefits of cloud application development with Macvel"></figure>
                     </div>
                 </div>
                 </div>
@@ -204,7 +175,7 @@
                 <div class="image-column col-xl-7 col-lg-6 col-md-12 col-sm-12">
                     <div class="inner-column wow fadeInLeft">
                         <div class="image-box">
-                            <figure class="image"><img src="assets/images/services/37.jpg" alt=""></figure>
+                            <figure class="image"><img src="assets/images/services/37.jpg" alt="Cloud application development by Macvel"></figure>
                             <div class="caption">Build What Matters. Scale Without Limits.</div>
                         </div>
                     </div>
@@ -214,4 +185,5 @@
     </div>
 </section>
 <!-- End Offer Section Four -->
+<?php include 'service-cta.php'; ?>
 <?php include 'footer.php' ?>

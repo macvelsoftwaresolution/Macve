@@ -1,332 +1,185 @@
 <?php include 'header.php' ?>
-    <section class="page-title" style="background-image: url(assets/images/background/page-title.jpg);">
-        <div class="container">
-            <div class="title-outer">
-                <h1 class="title">Training Programs</h1>
-                <ul class="page-breadcrumb">
-                    <li><a href="index.php">Home</a></li> 
-                    <li>Training Programs</li>
+<?php
+$SYLLABUS = ['Figma', 'HTML5', 'CSS', 'Bootstrap', 'JavaScript', 'React', 'Node.js', 'MongoDB'];
+
+$COURSES = [
+    ['icon' => 'assets/images/icons/home/1.png', 'name' => 'Full Stack Development', 'text' => 'Build complete web applications with React, Node.js and MongoDB.'],
+    ['icon' => 'assets/images/icons/home/3.png', 'name' => 'Data Science',           'text' => 'Analyse and visualise data to turn it into useful insights.'],
+    ['icon' => 'assets/images/icons/home/2.png', 'name' => 'Machine Learning',       'text' => 'Build intelligent systems with AI and predictive analytics.'],
+];
+
+$MODES = [
+    ['icon' => 'assets/images/icons/training/1.png', 'name' => 'Classroom Training',   'text' => 'Learn in person at our Sivakasi centre with hands-on guidance from trainers.'],
+    ['icon' => 'assets/images/icons/training/2.png', 'name' => 'Live Online Training', 'text' => 'Join live, instructor-led classes from anywhere.'],
+];
+
+$HIGHLIGHTS = [
+    ['img' => 'feature-1.jpg', 'icon' => 'fas fa-book-open',       'name' => 'Flexible Learning',      'text' => 'Classroom and online batches to suit your schedule.'],
+    ['img' => 'feature-2.jpg', 'icon' => 'fas fa-graduation-cap',  'name' => 'Basics to Advanced',     'text' => 'Step-by-step learning from the basics to an advanced level.'],
+    ['img' => 'feature-3.jpg', 'icon' => 'fas fa-user',            'name' => 'Learn from Experts',     'text' => 'Trainers with years of real software development experience.'],
+    ['img' => 'feature-4.jpg', 'icon' => 'fas fa-suitcase',        'name' => 'Hands-on Projects',      'text' => 'Build real-life projects and become job-ready.'],
+];
+
+$FAQ = [
+    ['Why choose Macvel for Full Stack Developer training?', 'We have 11+ years of experience in software training. You learn by building real projects, from the basics to an advanced level.'],
+    ['Who can join the course?', 'Students, graduates and working professionals. The course covers everything from the basics to an advanced level.'],
+    ['Which courses do you offer?', 'Full Stack Development, Data Science and Machine Learning.'],
+    ['What are the training modes?', 'Classroom training at our Sivakasi centre and live online training.'],
+    ['How do I register?', 'Fill in the Register Now form or call us on 94435 83356.'],
+];
+$faqSchema = ['@context' => 'https://schema.org', '@type' => 'FAQPage', 'mainEntity' => []];
+foreach ($FAQ as $q) {
+    $faqSchema['mainEntity'][] = ['@type' => 'Question', 'name' => $q[0], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $q[1]]];
+}
+?>
+<script type="application/ld+json"><?= json_encode($faqSchema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) ?></script>
+
+<section class="page-title" style="background-image: url(assets/images/background/page-title.jpg);">
+    <div class="auto-container">
+        <div class="title-outer">
+            <h1 class="title">Training Programs</h1>
+            <ul class="page-breadcrumb">
+                <li><a href="index.php">Home</a></li>
+                <li>Training Programs</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Intro -->
+<section class="training-intro">
+    <div class="auto-container">
+        <div class="row gy-5 gx-lg-5 align-items-center">
+            <div class="col-lg-7 wow fadeInLeft">
+                <div class="sec-title mb-4">
+                    <span class="sub-title">Full Stack Developer Course</span>
+                    <h2>Full Stack Developer Training in Sivakasi</h2>
+                    <div class="text mt-3">Learn Full Stack Development from the basics to an advanced level and gain real-time project experience. Available in the classroom and online.</div>
+                </div>
+                <ul class="about-points">
+                    <li><i class="fa fa-check"></i> 11+ Years in Software Training</li>
+                    <li><i class="fa fa-check"></i> Classroom &amp; Online Batches</li>
+                    <li><i class="fa fa-check"></i> Real-Time Projects</li>
+                    <li><i class="fa fa-check"></i> Basics to Advanced</li>
                 </ul>
+                <div class="btn-box d-flex flex-wrap gap-3 mt-4">
+                    <a href="register.php" class="theme-btn btn-style-one"><span class="btn-title">Enroll Now</span></a>
+                    <a href="tel:9443583356" class="theme-btn btn-style-one bg-dark"><span class="btn-title"><i class="fa fa-phone me-2"></i>94435 83356</span></a>
+                </div>
             </div>
-        </div>
-    </section>
-   
-
-    <section class="about-section-five ">
-		<div class="container">
-			<div class="row gy-5 gx-lg-5">
-				<div class="content-column col-xl-6 col-lg-7 col-md-12 col-sm-12 order-2 wow fadeInRight" data-wow-delay="600ms">
-					<div class="inner-column">
-						<div class="sec-title">
-							<!-- <span class="sub-title">About Our Company</span> -->
-							<h2>Full Stack Developer Training</h2>
-                            
-                            <div class="text">| Ranked #1 Full Stack Training Institute with Placement</div>
-							<div class="text">Macvel Provides the Best Full Stack Training In Sivakasi both Online & Offline with 100% Placements.
-                                Learn Full Stack Course From Basics to Advanced and get real-time Experience</div>
-						</div>
-
-						<ul class="list-style-three d-block mb-3">
-							<li class="w-100">Enroll Now for Trending Course with Job Assurence</li>
-							<li class="w-100">11+ Years experience in Software Training & Placements</li>
-						
-						</ul>
-
-						<div class="btn-box d-flex"> 
-							<div class="founder-info">
-								<h5 class="name">*Available for both Online & Classroom</h5>
-								
-							</div>
-						</div>
-					</div>
-				</div>
-                <div class="content-column col-xl-6 col-lg-5 col-md-12 col-sm-12 order-2 wow fadeInRight align-self-center" data-wow-delay="600ms">
-					<div class="inner-column">
-						<div class="sec-title">
-					
-							
-                        <div class="inner-column">
-                            <!-- Contact Form -->
-                            <div class="contact-form light wow fadeInLeft">
-                                <div class="title-box">
-                                    <span class="sub-title">Course Syllabus</span>
-                                  
-                                </div>
-                                <ul class="list-style-three border-0">
-                                    <li>Figma</li>
-                                    <li>HTML , HTML5</li>
-                                    <li>CSS</li>
-                                    <li>Bootstrap</li>
-                                    <li>Javascript</li>
-                                    <li>React</li>
-                                    <li>Node Js</li>
-                                    <li>MongoDb</li>
-                                </ul>
-                                <!--Contact Form-->
-                              
-                            </div>
-                            <!--End Contact Form -->
-    
-                        </div>
-					
-					</div>
-				</div>
-				<!-- Image Column -->
-			
-			</div>
-		</div>
-	</section>
-    <section class="services-section-four layout_6 bg-light">
-        <div class="container">
-            <div class="sec-title text-center"> 
-                <h2>We Offer Three Types of Tranining</h2>
-                
-            </div>
-    
-           <div class="row">
-    <!-- Service Block Four -->
-    <div class="service-block-four col-lg-4 col-md-6 col-sm-12 wow fadeInUp">
-        <div class="inner-box d-flex flex-column">
-            <div class="icon-box">
-              <img src="assets\images\icons\training\1.png" alt="classromm">
-            </div>
-            <h5 class="title"><a href="register.php">On-Premise Classroom Training</a></h5>
-            <div class="text">
-                Enhance your IT skills with our expert-led, on-premises classroom training. Get hands-on experience with real-world solutions in a collaborative learning environment.
-            </div>
-            <div class="mt-auto">
-                <a href="register.php" class="theme-btn btn-style-one"><span class="btn-title">Enroll Now</span></a>
-            </div>
-        </div>
-    </div>
-
-    <!-- Service Block Four -->
-    <div class="service-block-four col-lg-4 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="400ms">
-        <div class="inner-box d-flex flex-column">
-            <div class="icon-box">
-			<img src="assets\images\icons\training\2.png" alt="classromm">
-            </div>
-            <h5 class="title"><a href="register.php">Instructor-Led, Online Training</a></h5>
-            <div class="text">
-                A virtual classroom, though is online using digital conferencing, webinar, or learning management system technology to provide everyone access.
-            </div>
-            <div class="mt-auto">
-                <a href="register.php" class="theme-btn btn-style-one"><span class="btn-title">Enroll Now</span></a>
-            </div>
-        </div>
-    </div>
-
-    <!-- Service Block Four -->
-    <div class="service-block-four col-lg-4 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="800ms">
-        <div class="inner-box d-flex flex-column">
-            <div class="icon-box">
-			<img src="assets\images\icons\training\3.png" alt="classromm">
-            </div>
-            <h5 class="title"><a href="register.php">Self-Paced Online Training</a></h5>
-            <div class="text">
-                Self-paced learning means you can learn in your own time and schedule. There is no need to complete the assignments and take the courses at the same time as other learners.
-            </div>
-            <div class="mt-auto">
-                <a href="register.php" class="theme-btn btn-style-one"><span class="btn-title">Enroll Now</span></a>
-            </div>
-        </div>
-    </div>
-</div>
-
-        </div>
-    </section>
-    
-
-    <section class="features-section-three">
-    
-        <div class="sec-title text-center"> 
-            <h2>Program Highlights</h2>
-            
-        </div>
-		<div class="carousel-outer">
-			<div class="features-carousel owl-carousel owl-theme">
-				<!-- Feature Block Three -->
-				<div class="feature-block-three">
-					<div class="inner-box ">
-						<figure class="image">
-							<a href="javascript:;"><img src="assets/images/resource/feature-1.jpg" alt=""></a>
-							<span class="icon"><i class="fas fa-book-open"></i>
-                            </span>
-						</figure>
-						<h4 class="title"><a href="javascript:;">
-                            Convenient Learning Format</a></h4>
-						<div class="text">Industry experts provide personalized guidance through hands-on projects.</div>
-					</div>
-				</div>
-
-				<!-- Feature Block Three -->
-				<div class="feature-block-three">
-					<div class="inner-box ">
-						<figure class="image">
-							<a href="javascript:;"><img src="assets/images/resource/feature-2.jpg" alt=""></a>
-							<span class="icon"><i class="fas fa-graduation-cap"></i>
-                            </span>
-						</figure>
-						<h4 class="title"><a href="javascript:;">
-                            Dedicated career services</a></h4>
-						<div class="text">Resume & interview perps with industry experts & exclusive job board</div>
-					</div>
-				</div>
-
-				<!-- Feature Block Three -->
-				<div class="feature-block-three">
-					<div class="inner-box ">
-						<figure class="image">
-							<a href="javascript:;"><img src="assets/images/resource/feature-3.jpg" alt=""></a>
-							<span class="icon"><i class="fas fa-user"></i>
-                            </span>
-						</figure>
-						<h4 class="title"><a href="javascript:;">Learn form the Best</a></h4>
-						<div class="text">Award winnings faculties in Full Stack Domain form top IT background.</div>
-					</div>
-				</div>
-                <div class="feature-block-three">
-					<div class="inner-box ">
-						<figure class="image">
-							<a href="javascript:;"><img src="assets/images/resource/feature-4.jpg" alt=""></a>
-							<span class="icon"><i class="fas fa-suitcase"></i>
-                            </span>
-						</figure>
-						<h4 class="title"><a href="javascript:;">Hands on learning</a></h4>
-						<div class="text">Become job-ready by applying what you learn and build real-life projects.</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-    <section class="fun-fact-section">
-        <div class="container">
-            <div class="sec-title text-center">
-                <h2>You Always Get the Best Guidance</h2>
-               
-            </div>
-            <div class="fact-counter">
-                <div class="row">
-                    <!-- Counter block-->
-                    <div class="counter-block col-lg-4 col-md-6 col-sm-12 wow fadeInUp">
-                        <div class="inner">
-						<i class="icon flaticon-business-020-hierarchy"></i>
-                            <div class="count-box">
-                                <span class="count-text" data-speed="3000" data-stop="140">0</span>k
-                            </div>
-                            <h6 class="counter-title">Students Enrolled</h6>
-                        </div>
-                    </div>
-                    
-                    <!--Counter block-->
-                    <div class="counter-block col-lg-4 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="300ms">
-                        <div class="inner">
-                            <i class="icon flaticon-business-035-helpline"></i>
-                            <div class="count-box"><span class="count-text" data-speed="3000" data-stop="4000">0+</span>+</div>
-                            <h6 class="counter-title">Placed Students</h6>
-                        </div>
-                    </div>
-    
-                    <!--Counter block-->
-                    <div class="counter-block col-lg-4 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="600ms">
-                        <div class="inner">
-						<i class="icon flaticon-business-060-graph"></i>
-                         
-                            <div class="count-box"><span class="count-text" data-speed="3000" data-stop="11">0+</span>+
-                            </div>
-                            <h6 class="counter-title">Years of Experience</h6>
-                        </div>
-                    </div>
+            <div class="col-lg-5 wow fadeInRight">
+                <div class="syllabus-card">
+                    <h3 class="title">Course Syllabus</h3>
+                    <ul class="syllabus-list">
+                        <?php foreach ($SYLLABUS as $i => $s) { ?>
+                        <li><span class="num"><?= str_pad($i + 1, 2, '0', STR_PAD_LEFT) ?></span><?= seo_e($s) ?></li>
+                        <?php } ?>
+                    </ul>
                 </div>
             </div>
         </div>
-    </section>
-    <section class="call-to-action alternate" style="background-image: url(assets/images/background/1.jpg)">
-		<div class="container">
-			<div class="title-box  wow fadeInUp">
-				<div class="icon bounce-y"><img src="assets/images/logo.png" alt=""></div>
-				<h1 class="title">Want to pursue the Best  <br>Full Stack Traning with Macvel?</h1>
-                <p class="text-white">Macvel Full Stack Developer Course is all about your growth as a developer. Our hands on traning will make you a jack of all trades, which is the current demand in the market of developers.</p>
-				<a href="contact-us.php" class="theme-btn btn-style-one hvr-light"><span class="btn-title">Get Started</span></a>
-			</div>
-		</div>
-	</section>
-	<section class="faq-section">
-		<div class="container">
-			<div class="row">
-				<div class="col">
-                    <div class="sec-title text-center"> 
-                        <h2>Frequently Asked Questions</h2>
-                        
+    </div>
+</section>
+
+<!-- Courses -->
+<section class="services-section-four layout_6 bg-light">
+    <div class="auto-container">
+        <div class="sec-title text-center">
+            <span class="sub-title">Our Courses</span>
+            <h2>Courses We Offer</h2>
+        </div>
+        <div class="row gy-4 justify-content-center">
+            <?php foreach ($COURSES as $i => $c) { ?>
+            <div class="service-block-four col-lg-4 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="<?= $i * 150 ?>ms">
+                <div class="inner-box h-100">
+                    <div class="icon-box"><img src="<?= $c['icon'] ?>" alt=""></div>
+                    <h3 class="title h5"><a href="register.php"><?= seo_e($c['name']) ?></a></h3>
+                    <div class="text"><?= seo_e($c['text']) ?></div>
+                    <a href="register.php" class="service-more">Enroll now <i class="fa fa-long-arrow-alt-right"></i></a>
+                </div>
+            </div>
+            <?php } ?>
+        </div>
+    </div>
+</section>
+
+<!-- Training modes -->
+<section class="training-modes">
+    <div class="auto-container">
+        <div class="sec-title text-center">
+            <span class="sub-title">Learn Your Way</span>
+            <h2>Training Modes</h2>
+        </div>
+        <div class="row gy-4 justify-content-center">
+            <?php foreach ($MODES as $i => $m) { ?>
+            <div class="col-lg-4 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="<?= $i * 150 ?>ms">
+                <div class="mode-card">
+                    <img src="<?= $m['icon'] ?>" alt="" width="64" height="64">
+                    <h3 class="title"><?= seo_e($m['name']) ?></h3>
+                    <div class="text"><?= seo_e($m['text']) ?></div>
+                </div>
+            </div>
+            <?php } ?>
+        </div>
+    </div>
+</section>
+
+<!-- Highlights -->
+<section class="features-section-three">
+    <div class="sec-title text-center">
+        <span class="sub-title">Why Macvel</span>
+        <h2>Program Highlights</h2>
+    </div>
+    <div class="carousel-outer">
+        <div class="features-carousel owl-carousel owl-theme">
+            <?php foreach ($HIGHLIGHTS as $h) { ?>
+            <div class="feature-block-three">
+                <div class="inner-box">
+                    <figure class="image">
+                        <img src="assets/images/resource/<?= $h['img'] ?>" alt="<?= seo_e($h['name']) ?> at Macvel training">
+                        <span class="icon"><i class="<?= $h['icon'] ?>"></i></span>
+                    </figure>
+                    <h3 class="title h4"><?= seo_e($h['name']) ?></h3>
+                    <div class="text"><?= seo_e($h['text']) ?></div>
+                </div>
+            </div>
+            <?php } ?>
+        </div>
+    </div>
+</section>
+
+<?php include 'stats-section.php'; ?>
+
+<section class="call-to-action alternate" style="background-image: url(assets/images/background/1.jpg)">
+    <div class="container">
+        <div class="title-box wow fadeInUp">
+            <h2 class="title">Start Your IT Career with Macvel</h2>
+            <p class="text-white">Join our next Full Stack Developer batch in Sivakasi or online.</p>
+            <a href="register.php" class="theme-btn btn-style-one hvr-light"><span class="btn-title">Register Now</span></a>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section">
+    <div class="auto-container">
+        <div class="sec-title text-center">
+            <h2>Frequently Asked Questions</h2>
+        </div>
+        <ul class="accordion-box wow fadeInUp">
+            <?php foreach ($FAQ as $i => $q) { ?>
+            <li class="accordion block<?= $i === 0 ? ' active-block' : '' ?>">
+                <div class="acc-btn<?= $i === 0 ? ' active' : '' ?>"><?= seo_e($q[0]) ?>
+                    <div class="icon fa fa-plus"></div>
+                </div>
+                <div class="acc-content<?= $i === 0 ? ' current' : '' ?>">
+                    <div class="content">
+                        <div class="text"><?= seo_e($q[1]) ?></div>
                     </div>
-					<ul class="accordion-box wow fadeInRight">
-						<!--Block-->
-						<li class="accordion block active-block">
-							<div class="acc-btn active">Why enroll at Macvel for Full Stack Developer Traning?
-								<div class="icon fa fa-plus"></div>
-							</div>
-							<div class="acc-content current">
-								<div class="content">
-									<div class="text">Macvel is the Top Full Stack Traning Institute. Each tranier at the institute is an industry expert with more than ten years of experience. The Full Stack Developer course schedule is flexible, and course participants should not be concerned if they miss a class.</div>
-								</div>
-							</div>
-						</li>
-						<!--Block-->
-						<li class="accordion block">
-							<div class="acc-btn">What is the average salary of a fresher Full Stack Developer?
-								<div class="icon fa fa-plus"></div>
-							</div>
-							<div class="acc-content">
-								<div class="content">
-									<div class="text">The average salary for a Full Stack Developer(Fresher) is usually between 5 lacs to 18 lacs. The average salary of an experienced full stack developer in Bangalore is counted as 9 lacs.</div>
-								</div>
-							</div>
-						</li>
-						<!--Block-->
-						<li class="accordion block">
-							<div class="acc-btn">Is Full Stack an open source?
-								<div class="icon fa fa-plus"></div>
-							</div>
-							<div class="acc-content">
-								<div class="content">
-									<div class="text">Well, a Full Stack developer can work on open source as well as commerical software. However, due to recent industry demands, majority of the Full Stack Developers are seen working with products and services that are open source. Therefore, Full Stack Development does allow you to work on open source software and enhance your career graph at the same time.</div>
-								</div>
-							</div>
-						</li>
-						<!--Block-->
-						<li class="accordion block">
-							<div class="acc-btn">Is it easy to get a job after learning Full Stack?
-								<div class="icon fa fa-plus"></div>
-							</div>
-							<div class="acc-content">
-								<div class="content">
-									<div class="text">After the finishing the Full Stack Developer Course,Your life becomes easier because a job is guaranteed. There is a huge demand for Full Stack Professionals in the market and you will get a good job without any doubt.</div>
-								</div>
-							</div>
-						</li>
-                        <li class="accordion block">
-							<div class="acc-btn">What are the modes of traning for Full Stack Developer Training Course in Macvel?
-								<div class="icon fa fa-plus"></div>
-							</div>
-							<div class="acc-content">
-								<div class="content">
-									<div class="text">We offer Classroom Training and Online Training.</div>
-								</div>
-							</div>
-						</li>
-                        <li class="accordion block">
-							<div class="acc-btn">Does Macvel offer Job Assistance?
-								<div class="icon fa fa-plus"></div>
-							</div>
-							<div class="acc-content">
-								<div class="content">
-									<div class="text">Yes, We at Macvel offer Full Stack Traning with 100% job placement in Chennai & Madurai for certified professionals. For this, we are exclusively tied-up with top MNCs from around the world.</div>
-								</div>
-							</div>
-						</li>
-					</ul>
-				</div>
-			</div>
-		</div>
-	</section>
+                </div>
+            </li>
+            <?php } ?>
+        </ul>
+    </div>
+</section>
 <?php include 'footer.php' ?>

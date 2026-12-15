@@ -16,24 +16,34 @@
         <section class="about-section-five ">
             <div class="auto-container">
                 <div class="row">
-                    <div class="content-column col-xl-6 col-lg-7 col-md-12 col-sm-12 align-self-center order-2 wow fadeInRight" data-wow-delay="600ms">
+                    <div class="content-column col-xl-6 col-lg-7 col-md-12 col-sm-12 align-self-center order-lg-2 wow fadeInRight">
                         <div class="inner-column">
                             <div class="sec-title">
                                 <span class="sub-title">About Our Company</span>
-                                <h2>Overview</h2>
-                                <div class="text mt-2">Macvel, a software and solutions services company. Highlight Macvel’s mission, expertise, and commitment to delivering innovative and scalable solutions. Emphasize the company’s focus on solving business challenges through technology, ensuring quality, and building long-term client relationships. Maintain a professional yet approachable tone, showcasing Macvel’s
-                                     passion for innovation and excellence in the tech industry.</div>
+                                <h2>Software Company &amp; IT Training in Sivakasi</h2>
+                                <div class="text mt-3">Macvel Software Solutions Private Limited builds custom web, mobile, desktop and cloud applications for businesses, along with our own apps such as DEVI and Eluthukal.</div>
+                                <div class="text mt-3">With 11+ years in software training, we also prepare students for IT careers through hands-on courses in Full Stack Development, Data Science and Machine Learning.</div>
                             </div>
-    
+                            <ul class="about-points">
+                                <li><i class="fa fa-check"></i> Custom Software Development</li>
+                                <li><i class="fa fa-check"></i> Web &amp; Mobile Apps</li>
+                                <li><i class="fa fa-check"></i> Hands-on IT Training</li>
+                                <li><i class="fa fa-check"></i> Our Own Apps on Google Play</li>
+                            </ul>
+                            <div class="btn-box d-flex flex-wrap gap-3 mt-4">
+                                <a href="services.php" class="theme-btn btn-style-one"><span class="btn-title">Our Services</span></a>
+                                <a href="products.php" class="theme-btn btn-style-one bg-dark"><span class="btn-title">Our Products</span></a>
+                            </div>
+
                         </div>
                     </div>
     
                     <!-- Image Column -->
                     <div class="image-column col-xl-6 col-lg-5 col-md-12 col-sm-12">
                         <div class="inner-column">
-                            <figure class="image-1 overlay-anim wow fadeInUp"><img src="assets/images/resource/about-5.jpg" alt="">
+                            <figure class="image-1 overlay-anim wow fadeInUp"><img src="assets/images/resource/about-5.jpg" alt="Macvel Software Solutions team at work">
                             </figure>
-                            <figure class="image-2 overlay-anim wow fadeInRight"><img src="assets/images/resource/about-10.jpg" alt="">
+                            <figure class="image-2 overlay-anim wow fadeInRight"><img src="assets/images/resource/about-10.jpg" alt="Software development team discussion at Macvel">
                             </figure>
                         </div>
                     </div>
@@ -92,47 +102,7 @@
             </div>
         </section>
 
-        <section class="fun-fact-section">
-            <div class="auto-container">
-                <div class="sec-title text-center">
-                    <h2>Featured Projects & Success Metrics</h2>
-                    <p>Quick stats or highlights from both training and software development sectors</p>
-                </div>
-                <div class="fact-counter">
-                    <div class="row">
-                        <!-- Counter block-->
-                        <div class="counter-block col-lg-4 col-md-6 col-sm-12 wow fadeInUp">
-                            <div class="inner">
-                            <i class="icon flaticon-business-020-hierarchy"></i>
-                              
-                                <div class="count-box"><span class="count-text" data-speed="3000" data-stop="500">0+</span>+
-                                </div>
-                                <h6 class="counter-title">Students Trained</h6>
-                            </div>
-                        </div>
-        
-                        <!--Counter block-->
-                        <div class="counter-block col-lg-4 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="300ms">
-                            <div class="inner">
-                                <i class="icon flaticon-business-035-helpline"></i>
-                                <div class="count-box"><span class="count-text" data-speed="3000" data-stop="50">0+</span>+</div>
-                                <h6 class="counter-title">Workshops & Bootcamps</h6>
-                            </div>
-                        </div>
-        
-                        <!--Counter block-->
-                        <div class="counter-block col-lg-4 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="600ms">
-                            <div class="inner">
-                            <i class="icon flaticon-business-060-graph"></i>
-                                <div class="count-box"><span class="count-text" data-speed="3000" data-stop="200">0+</span>+
-                                </div>
-                                <h6 class="counter-title">Successfull Projects</h6>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+<?php include 'stats-section.php'; ?>
        	<!-- Call To Action Three -->
 	<section class="call-to-action-three bg-light">
 		<div class="auto-container">

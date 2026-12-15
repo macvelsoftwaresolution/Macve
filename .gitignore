@@ -1,0 +1,2 @@
+# SMTP password file: keep it out of git
+mail-config.php

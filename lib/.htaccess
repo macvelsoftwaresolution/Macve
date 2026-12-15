@@ -1,0 +1,4 @@
+# Mail library: never opened directly in a browser
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>

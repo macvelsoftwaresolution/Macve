@@ -22,7 +22,7 @@
                 <div class="inner-column wow fadeInRight">
                     <div class="sec-title mb-4">
                         <div class="sub-title">Grow Your Brand Online</div>
-                        <h3>SEO & Digital Marketing<br> That Delivers Results</h3>
+                        <h2>SEO & Digital Marketing<br> That Delivers Results</h2>
                         <p>Our tailored strategies help you rank higher, attract quality traffic, and convert visitors into loyal customers. From technical SEO to social media campaigns, we cover all aspects of your digital presence.</p>
                     </div>
 
@@ -54,34 +54,6 @@
                 <div class="inner-column">
                     <!-- You can uncomment the form below if needed -->
                     <!-- Contact Form -->
-                    <!-- <div class="contact-form light wow fadeInLeft">
-                        <div class="title-box">
-                            <span class="sub-title">Contact us</span>
-                            <h3>Schedule Call</h3>
-                        </div>
-                        <form method="post" action="" id="contact-form">
-                            <div class="form-group">
-                                <input type="text" name="full_name" placeholder="Your Name" required>
-                            </div>
-                            <div class="form-group">
-                                <input type="text" name="Email" placeholder="Email Address" required>
-                            </div>
-                            <div class="form-group">
-                                <input type="text" name="Phone" placeholder="Phone Number" required>
-                            </div>
-                            <div class="form-group">
-                                <input type="text" name="Country" placeholder="Country" required>
-                            </div>
-                            <div class="form-group">
-                                <textarea name="message" placeholder="Write a Message" required></textarea>
-                            </div>
-                            <div class="form-group">
-                                <button class="theme-btn btn-style-one" type="submit" name="submit-form">
-                                    <span class="btn-title">Send a message</span>
-                                </button>
-                            </div>
-                        </form>
-                    </div> -->
                     <!-- Image instead of form -->
                     <div class="image-column">
                         <div class="image-box">
@@ -233,4 +205,5 @@
 
 
 <!-- End Offer Section Four -->
+<?php include 'service-cta.php'; ?>
 <?php include 'footer.php' ?>

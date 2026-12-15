@@ -22,7 +22,7 @@
                 <div class="inner-column wow fadeInRight">
                     <div class="sec-title mb-4">
     <div class="sub-title">Powerful Desktop Solutions</div>
-   <h3>Smart Desktop Apps<br> Built for Efficiency</h3>
+   <h2>Smart Desktop Apps<br> Built for Efficiency</h2>
 
     <p>We develop secure, high-performance desktop apps tailored to your business needs. 
        Whether it's Windows, macOS, or cross-platform, our solutions ensure seamless functionality and user experience.</p>
@@ -55,39 +55,10 @@
             <div class="form-column   col-lg-6 col-md-12 col-sm-12 align-self-center">
                 <div class="inner-column">
                     <!-- Contact Form -->
-                    <!-- <div class="contact-form light wow fadeInLeft">
-                        <div class="title-box">
-                        	<span class="sub-title">Contact us</span>
-                        	<h3>Schedule Call</h3>
-                        </div> 
-                        <form method="post" action="" id="contact-form">
-                        	<div class="form-group">
-                        		<input type="text" name="full_name" placeholder="Your Name" required>
-                        	</div>
-                        
-                        	<div class="form-group">
-                        		<input type="text" name="Email" placeholder="Email Address" required>
-                        	</div>
-                        
-                        	<div class="form-group">
-                        		<input type="text" name="Phone" placeholder="Phone Number" required>
-                        	</div>
-                                                 <div class="form-group">
-                        		<input type="text" name="Country" placeholder="Country" required>
-                        	</div>
-                        	<div class="form-group">
-                        		<textarea name="message" placeholder="Write a Message" required></textarea>
-                        	</div>
-                        
-                        	<div class="form-group">
-                        		<button class="theme-btn btn-style-one" type="submit" name="submit-form"><span class="btn-title">Send a m essage</span></button>
-                        	</div>
-                        </form>
-                        </div> -->
                     <!--End Contact Form -->
                     <div class="image-column">
                     <div class="image-box">
-                        <figure class="image"><img src="assets/images/resource/benefits.jpg" alt=""></figure>
+                        <figure class="image"><img src="assets/images/resource/benefits.jpg" alt="Benefits of desktop application development with Macvel"></figure>
                     </div>
                 </div>
                 </div>
@@ -212,4 +183,5 @@
 </section>
 
 <!-- End Offer Section Four -->
+<?php include 'service-cta.php'; ?>
 <?php include 'footer.php' ?>
